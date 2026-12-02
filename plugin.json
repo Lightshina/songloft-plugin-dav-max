@@ -1,10 +1,10 @@
 {
   "$schema": "https://raw.githubusercontent.com/songloft-org/plugin-toolchain/main/schemas/plugin.schema.json",
   "name": "WebDAV 音乐源",
-  "version": "1.2.0",
-  "description": "通过 WebDAV 协议接入外部音乐库",
+  "version": "1.3.0",
+  "description": "通过 WebDAV 协议接入外部音乐库（放宽扫描上限：30 万条目 / 3 万目录）",
   "author": "Songloft Team",
-  "homepage": "https://github.com/songloft-org/songloft-plugin-dav",
+  "homepage": "https://github.com/Lightshina/songloft-plugin-dav-max",
   "license": "Apache-2.0",
   "icon": "icon.svg",
   "entryPath": "dav",
@@ -17,8 +17,8 @@
     "playlists.read",
     "playlists.write"
   ],
-  "updateUrl": "https://github.com/Lightshina/songloft-plugin-dav-max/edit/main/plugin.json",
-  "download_url": "https://github.com/songloft-org/songloft-plugin-dav/releases/download/v1.2.0/dav.jsplugin.zip",
-  "entryHash": "01539e806099d0a2e933db92fcfdcf3d90ed54e6a16137be768d474c9345e999",
-  "zipHash": "ed4edaa1d6ccb86a17c698f00dfe0446b5e9b99f44ca384bdd85cdb9a18aafa3"
+  "updateUrl": "https://raw.githubusercontent.com/Lightshina/songloft-plugin-dav-max/main/plugin.json",
+  "download_url": "https://github.com/Lightshina/songloft-plugin-dav-max/releases/download/v1.3.0/dav.jsplugin.zip",
+  "entryHash": "c479dbf60e921e0a52e1181feb59b2177a641969982f7db82f5a8d25517d3db5",
+  "zipHash": "22bb3d8143d623c2cdcf63998cf933d54054bae98065287854d380da92a1e0cd"
 }
