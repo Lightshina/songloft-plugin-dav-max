@@ -63,8 +63,8 @@ export interface DavScanBatchResult {
 
 export const DEFAULT_DAV_SCAN_LIMITS: DavScanLimits = {
   maxDepth: 32,
-  maxEntries: 20000,
-  maxDirectories: 2000
+  maxEntries: 300000,
+  maxDirectories: 30000
 }
 
 const DAV_SYNC_PROPFIND_TIMEOUT_MS = 25000
