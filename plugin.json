@@ -17,7 +17,7 @@
     "playlists.read",
     "playlists.write"
   ],
-  "updateUrl": "https://raw.githubusercontent.com/songloft-org/songloft-plugin-dav/main/plugin.json",
+  "updateUrl": "https://github.com/Lightshina/songloft-plugin-dav-max/edit/main/plugin.json",
   "download_url": "https://github.com/songloft-org/songloft-plugin-dav/releases/download/v1.2.0/dav.jsplugin.zip",
   "entryHash": "01539e806099d0a2e933db92fcfdcf3d90ed54e6a16137be768d474c9345e999",
   "zipHash": "ed4edaa1d6ccb86a17c698f00dfe0446b5e9b99f44ca384bdd85cdb9a18aafa3"
